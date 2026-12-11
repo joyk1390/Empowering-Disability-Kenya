@@ -1,122 +1,273 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Empowering Persons with Disabilities in Rural Kenya. A community initiative promoting dignity, inclusion, skills development and economic opportunities in Vihiga County.">
 <title>Empowering Persons with Disabilities in Rural Kenya</title>
-<meta name="description" content="A community initiative promoting disability inclusion, skills development and livelihood opportunities in Vihiga County, Kenya.">
+
 <style>
-*{box-sizing:border-box;scroll-behavior:smooth}
-body{margin:0;font-family:Arial,sans-serif;color:#26332f;line-height:1.65}
-header{background:#173c36;color:white;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
-.logo{font-weight:bold;font-size:19px}
-nav a{color:white;text-decoration:none;margin:0 9px;font-size:14px}
-.hero{background:linear-gradient(110deg,#173c36,#397b65);color:white;padding:90px 8%;text-align:center}
-.hero h1{font-size:clamp(32px,5vw,52px);line-height:1.15;max-width:850px;margin:0 auto 20px}
-.hero p{max-width:700px;margin:0 auto 25px;font-size:18px}
-.btn{display:inline-block;background:#e9b84b;color:#173c36;padding:13px 23px;border-radius:5px;text-decoration:none;font-weight:bold;margin:5px}
-section{padding:65px 8%}
-h2{color:#205744;font-size:30px}
-.intro{text-align:center;max-width:850px;margin:auto}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin-top:30px}
-.card{background:#f1f6f3;padding:25px;border-radius:9px;border-bottom:4px solid #397b65}
-.card h3{color:#205744}
-.soft{background:#f3f7f5}
-.goals{background:#173c36;color:white}
-.goals h2{color:white}
-.goals .card{background:#285b4d;color:white;border:1px solid #548b76}
-.contact{background:#eaf2ed}
-footer{background:#102c27;color:white;text-align:center;padding:25px}
-a{overflow-wrap:anywhere}
+:root {
+  --green:#174b3b;
+  --deep:#10352b;
+  --gold:#e5b744;
+  --light:#f2f7f3;
+  --white:#ffffff;
+  --text:#34433c;
+}
+* {box-sizing:border-box;scroll-behavior:smooth}
+body {
+  margin:0;font-family:Arial,sans-serif;
+  color:var(--text);line-height:1.7;
+}
+header {
+  background:var(--deep);color:white;padding:15px 7%;
+  display:flex;justify-content:space-between;
+  align-items:center;gap:15px;flex-wrap:wrap;
+}
+.brand {display:flex;align-items:center;gap:12px}
+.logo {
+  width:48px;height:48px;border-radius:50%;
+  background:var(--gold);color:var(--deep);
+  display:grid;place-items:center;font-weight:bold;font-size:22px;
+}
+.brand strong {font-size:17px}
+nav {display:flex;flex-wrap:wrap;gap:16px}
+nav a {color:white;text-decoration:none;font-size:14px}
+nav a:hover {color:var(--gold)}
+.hero {
+  background:linear-gradient(125deg,#10352b,#34765b);
+  color:white;text-align:center;padding:90px 8%;
+}
+.hero .eyebrow {color:var(--gold);font-weight:bold;letter-spacing:2px}
+.hero h1 {font-size:clamp(32px,5vw,54px);line-height:1.15;max-width:900px;margin:18px auto}
+.hero p {max-width:750px;margin:20px auto;font-size:18px}
+.button {
+  display:inline-block;background:var(--gold);color:var(--deep);
+  padding:13px 22px;border-radius:5px;text-decoration:none;
+  font-weight:bold;margin:8px 5px;
+}
+.button:hover {opacity:.88}
+.button.outline {background:transparent;border:1px solid white;color:white}
+section {padding:65px 8%}
+.container {max-width:1100px;margin:auto}
+.heading {text-align:center;max-width:780px;margin:0 auto 30px}
+h2 {color:var(--green);font-size:30px;line-height:1.3}
+h3 {color:var(--green)}
+.soft {background:var(--light)}
+.cards {
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;margin-top:30px;
+}
+.card {
+  background:white;padding:24px;border-radius:9px;
+  border:1px solid #e2ebe5;border-top:4px solid var(--green);
+}
+.card .symbol {font-size:27px}
+.about-grid {
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+}
+.about-box {background:var(--light);padding:25px;border-radius:9px}
+.goals {background:var(--deep);color:white}
+.goals h2,.goals h3 {color:white}
+.goals .card {background:#20523f;color:white;border-color:#54816b}
+.goals .number {font-size:34px;color:var(--gold);font-weight:bold}
+.partner {
+  background:#e9f1eb;text-align:center;
+}
+.contact {
+  background:var(--light);text-align:center;
+}
+.contact a {color:var(--green)}
+footer {
+  background:var(--deep);color:white;text-align:center;padding:30px 8%;
+}
+footer p {margin:6px}
+.small {font-size:13px;color:#68776e}
+@media(max-width:600px) {
+ header {justify-content:center}
+ nav {justify-content:center}
+ .hero {padding:65px 6%}
+ section {padding:48px 6%}
+}
 </style>
 </head>
+
 <body>
 
 <header>
- <div class="logo">Empowering Disability Inclusion</div>
+ <div class="brand">
+  <div class="logo">EI</div>
+  <strong>Empowering Disability Inclusion</strong>
+ </div>
  <nav>
   <a href="#about">About</a>
+  <a href="#mission">Our Mission</a>
   <a href="#focus">Our Focus</a>
   <a href="#goals">Our Goals</a>
+  <a href="#partners">Partnerships</a>
   <a href="#contact">Contact</a>
  </nav>
 </header>
 
+<main>
 <div class="hero">
- <p>INCLUSION • DIGNITY • OPPORTUNITY</p>
+ <div class="eyebrow">DIGNITY • INCLUSION • OPPORTUNITY</div>
  <h1>Empowering Persons with Disabilities in Rural Kenya</h1>
- <p>Building inclusive communities where persons with disabilities can access opportunities, develop skills and participate fully in society.</p>
- <a class="btn" href="#about">Discover Our Initiative</a>
- <a class="btn" href="#contact">Partner With Us</a>
- <p>Vihiga County, Kenya</p>
+ <p>Building inclusive communities where persons with disabilities can develop skills, access opportunities and participate meaningfully in society.</p>
+ <a class="button" href="#about">Discover Our Initiative</a>
+ <a class="button outline" href="#partners">Partner With Us</a>
+ <p><strong>Vihiga County, Kenya</strong></p>
 </div>
 
 <section id="about">
- <div class="intro">
-  <h2>About Our Initiative</h2>
-  <p>Empowering Persons with Disabilities in Rural Kenya is a community initiative founded by Joy Kwendo. It aims to address barriers that prevent persons with disabilities from accessing opportunities, participating in community life and improving their livelihoods.</p>
-  <p>Our approach focuses on dignity, inclusion, practical skills, community participation and collaboration with organisations that share our vision.</p>
-  <h3>Our Mission</h3>
-  <p>To promote the inclusion and empowerment of persons with disabilities through skills development, livelihood opportunities, awareness and access to essential services.</p>
-  <h3>Our Vision</h3>
-  <p>A society where persons with disabilities enjoy equal rights, dignity and opportunities to thrive.</p>
+ <div class="container">
+  <div class="heading">
+   <h2>About Our Initiative</h2>
+   <p>Empowering Persons with Disabilities in Rural Kenya is a developing community initiative founded by Joy Kwendo. The initiative seeks to promote inclusion, dignity, independence and economic opportunities for persons with disabilities in rural communities.</p>
+  </div>
+  <div class="about-grid">
+   <div class="about-box">
+    <h3>Our Vision</h3>
+    <p>A society where persons with disabilities enjoy equal rights, dignity, opportunities and full participation in community life.</p>
+   </div>
+   <div class="about-box">
+    <h3>Our Mission</h3>
+    <p>To promote disability inclusion through skills development, livelihood opportunities, community awareness and access to appropriate services.</p>
+   </div>
+   <div class="about-box">
+    <h3>Our Values</h3>
+    <p>Dignity, equality, accessibility, accountability, participation, respect and community empowerment.</p>
+   </div>
+  </div>
  </div>
 </section>
 
 <section id="focus" class="soft">
- <div class="intro">
-  <h2>Our Areas of Focus</h2>
-  <p>Our proposed activities are designed around the needs and priorities of local communities.</p>
- </div>
- <div class="cards">
-  <div class="card"><h3>Skills Development</h3><p>Practical training and learning opportunities to help participants develop useful skills.</p></div>
-  <div class="card"><h3>Economic Empowerment</h3><p>Livelihood planning, entrepreneurship guidance and mentoring for participants.</p></div>
-  <div class="card"><h3>Disability Awareness</h3><p>Promoting understanding, respect, equal rights and inclusion within communities.</p></div>
-  <div class="card"><h3>Access to Services</h3><p>Helping participants identify relevant services and connect with appropriate providers.</p></div>
-  <div class="card"><h3>Community Support</h3><p>Encouraging peer support, participation and collaboration with families and community leaders.</p></div>
-  <div class="card"><h3>Partnerships</h3><p>Working with organisations, institutions and individuals committed to disability inclusion.</p></div>
+ <div class="container">
+  <div class="heading">
+   <h2>Our Areas of Focus</h2>
+   <p>Our proposed approach responds to barriers that can limit participation and opportunities for persons with disabilities.</p>
+  </div>
+  <div class="cards">
+   <div class="card">
+    <div class="symbol">📚</div>
+    <h3>Skills Development</h3>
+    <p>Promoting practical training and learning opportunities that can strengthen participants' skills and confidence.</p>
+   </div>
+   <div class="card">
+    <div class="symbol">🌱</div>
+    <h3>Economic Empowerment</h3>
+    <p>Encouraging entrepreneurship, livelihood planning, mentoring and access to economic opportunities.</p>
+   </div>
+   <div class="card">
+    <div class="symbol">🤝</div>
+    <h3>Disability Awareness</h3>
+    <p>Promoting respect, equal rights, understanding and inclusion within families and communities.</p>
+   </div>
+   <div class="card">
+    <div class="symbol">♿</div>
+    <h3>Access to Services</h3>
+    <p>Helping participants identify relevant services and connect with appropriate providers.</p>
+   </div>
+   <div class="card">
+    <div class="symbol">💚</div>
+    <h3>Community Support</h3>
+    <p>Encouraging peer networks, family participation and community-led support.</p>
+   </div>
+   <div class="card">
+    <div class="symbol">🌍</div>
+    <h3>Partnerships</h3>
+    <p>Building relationships with organisations, institutions, donors and volunteers.</p>
+   </div>
+  </div>
  </div>
 </section>
 
 <section id="goals" class="goals">
- <div class="intro">
-  <h2>Our Proposed Pilot Goals</h2>
-  <p>Our initial concept is a 12-month pilot programme in Vihiga County. These are planning targets, not results already achieved.</p>
- </div>
- <div class="cards">
-  <div class="card"><h3>60</h3><p>Persons with disabilities targeted for direct participation.</p></div>
-  <div class="card"><h3>4</h3><p>Community disability awareness forums proposed.</p></div>
-  <div class="card"><h3>3</h3><p>Skills development training cycles proposed.</p></div>
-  <div class="card"><h3>30</h3><p>Participants targeted for livelihood planning and mentoring.</p></div>
+ <div class="container">
+  <div class="heading">
+   <h2>Our Proposed Pilot Goals</h2>
+   <p>We are developing a proposed 12-month pilot programme in Vihiga County. The following figures are planning targets, not achievements already recorded.</p>
+  </div>
+  <div class="cards">
+   <div class="card">
+    <div class="number">60</div>
+    <h3>Direct Participants</h3>
+    <p>Persons with disabilities targeted for participation.</p>
+   </div>
+   <div class="card">
+    <div class="number">4</div>
+    <h3>Awareness Forums</h3>
+    <p>Community inclusion forums proposed.</p>
+   </div>
+   <div class="card">
+    <div class="number">3</div>
+    <h3>Training Cycles</h3>
+    <p>Skills development cycles proposed.</p>
+   </div>
+   <div class="card">
+    <div class="number">30</div>
+    <h3>Livelihood Plans</h3>
+    <p>Participants targeted for livelihood planning and mentoring.</p>
+   </div>
+  </div>
  </div>
 </section>
 
-<section>
- <div class="intro">
-  <h2>Partner With Us</h2>
-  <p>We welcome conversations with development organisations, disability rights groups, donors, volunteers and community partners interested in building inclusive communities.</p>
-  <p>We are seeking technical guidance, collaboration, capacity development and potential project support.</p>
-  <a class="btn" href="mailto:joykwendo51@gmail.com?subject=Partnership%20Enquiry">Discuss a Partnership</a>
+<section id="partners">
+ <div class="container">
+  <div class="heading">
+   <h2>Partner With Us</h2>
+   <p>We welcome conversations with organisations and individuals who share our commitment to disability inclusion and community empowerment.</p>
+  </div>
+  <div class="cards">
+   <div class="card">
+    <h3>Development Partners</h3>
+    <p>We welcome technical guidance, programme collaboration and opportunities to strengthen our community initiative.</p>
+   </div>
+   <div class="card">
+    <h3>Donors and Supporters</h3>
+    <p>We welcome discussions about potential funding, resources and support for our proposed activities.</p>
+   </div>
+   <div class="card">
+    <h3>Community Organisations</h3>
+    <p>We welcome engagement with registered local organisations and organisations of persons with disabilities.</p>
+   </div>
+  </div>
+  <p class="small" style="text-align:center;margin-top:25px">This is a developing community initiative. It is not presented as a registered NGO or CBO. Partnerships and funding are being explored.</p>
+ </div>
+</section>
+
+<section class="partner">
+ <div class="container">
+  <h2>Be Part of an Inclusive Future</h2>
+  <p>Your partnership, guidance or support can help advance dignity, opportunity and participation for persons with disabilities.</p>
+  <a class="button" href="mailto:joykwendo51@gmail.com?subject=Partnership%20Enquiry">Send a Partnership Enquiry</a>
  </div>
 </section>
 
 <section id="contact" class="contact">
- <div class="intro">
+ <div class="container">
   <h2>Contact Us</h2>
-  <p>For partnership enquiries, project information or opportunities to collaborate, please get in touch.</p>
-  <p><strong>Founder & Coordinator:</strong> Joy Kwendo</p>
+  <p>We would be pleased to hear from potential partners, supporters and community members.</p>
+  <p><strong>Founder and Coordinator:</strong> Joy Kwendo</p>
   <p><strong>Location:</strong> Vihiga County, Kenya</p>
   <p><strong>Phone:</strong> <a href="tel:+254731750935">+254 731 750 935</a></p>
   <p><strong>Email:</strong> <a href="mailto:joykwendo51@gmail.com">joykwendo51@gmail.com</a></p>
-  <a class="btn" href="https://wa.me/254731750935">Contact us on WhatsApp</a>
+  <a class="button" href="https://wa.me/254731750935">Contact Us on WhatsApp</a>
  </div>
 </section>
+</main>
 
 <footer>
- <p>Empowering Persons with Disabilities in Rural Kenya</p>
+ <h3 style="color:#e5b744">Empowering Persons with Disabilities in Rural Kenya</h3>
  <p>Vihiga County, Kenya</p>
- <p>© 2026 Community Initiative. All rights reserved.</p>
+ <p>Promoting dignity, inclusion and opportunity.</p>
+ <p>© 2026 Community Initiative</p>
 </footer>
 
 </body>
